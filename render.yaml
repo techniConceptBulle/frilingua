@@ -1,0 +1,15 @@
+# Configuration Render pour Fri Lingua
+# Ce fichier permet de configurer le déploiement sur Render
+# Note: Pour les sites statiques, Render détecte automatiquement le type
+# Ce fichier est optionnel mais peut être utile pour la documentation
+
+# Pour un site statique sur Render, vous pouvez aussi créer le service
+# directement via l'interface web sans ce fichier.
+# Ce fichier sert principalement de référence pour la configuration.
+
+# Configuration recommandée dans l'interface Render :
+# - Type: Static Site
+# - Build Command: (vide)
+# - Publish Directory: . (point)
+# - Branch: main (ou master)
+

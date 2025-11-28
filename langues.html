@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Découvrez toutes les langues disponibles pour vos séjours linguistiques avec Fri Lingua. Anglais, allemand, espagnol, italien et bien plus.">
+  <title>Toutes les langues | Fri Lingua</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <header class="header" role="banner">
+    <div class="header__container container">
+      <a href="/" class="header__logo">
+        <img src="https://www.frilingua.ch/uploads/1/2/2/2/122272991/logo-horizontal-blanc-frilingua.png" alt="Fri Lingua">
+      </a>
+            <nav class="header__nav" aria-label="Navigation principale">
+        <a href="/" class="header__nav-link">Accueil</a>
+        <div class="header__nav-item">
+          <a href="/langues.html" class="header__nav-link">Langues</a>
+          <ul class="header__submenu" role="menu">
+            <li class="header__submenu-item">
+              <a href="/langue.html?langue=anglais" class="header__submenu-link header__submenu-link--has-submenu" role="menuitem">Anglais</a>
+              <ul class="header__subsubmenu" role="menu">
+                <li><a href="/pays.html?langue=anglais&pays=angleterre" class="header__subsubmenu-link" role="menuitem">Angleterre</a></li>
+                <li><a href="/pays.html?langue=anglais&pays=irlande" class="header__subsubmenu-link" role="menuitem">Irlande</a></li>
+                <li><a href="/pays.html?langue=anglais&pays=usa" class="header__subsubmenu-link" role="menuitem">USA</a></li>
+                <li><a href="/pays.html?langue=anglais&pays=canada" class="header__subsubmenu-link" role="menuitem">Canada</a></li>
+                <li><a href="/pays.html?langue=anglais&pays=australie" class="header__subsubmenu-link" role="menuitem">Australie</a></li>
+                <li><a href="/pays.html?langue=anglais&pays=nouvelle-zelande" class="header__subsubmenu-link" role="menuitem">Nouvelle-Zélande</a></li>
+              </ul>
+            </li>
+            <li class="header__submenu-item">
+              <a href="/langue.html?langue=allemand" class="header__submenu-link header__submenu-link--has-submenu" role="menuitem">Allemand</a>
+              <ul class="header__subsubmenu" role="menu">
+                <li><a href="/pays.html?langue=allemand&pays=allemagne" class="header__subsubmenu-link" role="menuitem">Allemagne</a></li>
+                <li><a href="/pays.html?langue=allemand&pays=autriche" class="header__subsubmenu-link" role="menuitem">Autriche</a></li>
+              </ul>
+            </li>
+            <li class="header__submenu-item">
+              <a href="/langue.html?langue=japonais" class="header__submenu-link header__submenu-link--has-submenu" role="menuitem">Japonais - Coréen</a>
+              <ul class="header__subsubmenu" role="menu">
+                <li><a href="/pays.html?langue=japonais&pays=japon" class="header__subsubmenu-link" role="menuitem">Japon</a></li>
+                <li><a href="/pays.html?langue=coreen&pays=coree-du-sud" class="header__subsubmenu-link" role="menuitem">Corée du Sud</a></li>
+              </ul>
+            </li>
+            <li><hr></li>
+            <li><a href="/langues.html" class="header__submenu-link" role="menuitem">Autres langues</a></li>
+          </ul>
+        </div>
+        <a href="/cours.html" class="header__nav-link">Cours</a>
+        <a href="/a-propos.html" class="header__nav-link">A propos</a>
+        <a href="/promotions.html" class="header__nav-link">Promotions</a>
+        <a href="/informations.html" class="header__nav-link">Informations</a>
+        <a href="/contact.html" class="header__nav-link">Contact</a>
+      </nav>
+      <div class="header__actions">
+        <a href="/contact.html" class="btn btn--primary">Devis gratuit</a>
+        <button class="header__menu-toggle" aria-label="Ouvrir le menu">
+          <svg class="header__menu-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 12H21M3 6H21M3 18H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" aria-label="Navigation mobile">
+      <div class="mobile-nav__header">
+        <a href="/" class="header__logo">
+          <img src="https://www.frilingua.ch/uploads/1/2/2/2/122272991/logo-horizontal-blanc-frilingua.png" alt="Fri Lingua">
+        </a>
+        <button class="mobile-nav__close" aria-label="Fermer le menu">
+          <svg class="header__menu-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+            <ul class="mobile-nav__list">
+        <li><a href="/" class="mobile-nav__link">Accueil</a></li>
+        <li><a href="/langues.html" class="mobile-nav__link">Langues</a></li>
+        <li><a href="/cours.html" class="mobile-nav__link">Cours</a></li>
+        <li><a href="/a-propos.html" class="mobile-nav__link">A propos</a></li>
+        <li><a href="/promotions.html" class="mobile-nav__link">Promotions</a></li>
+        <li><a href="/informations.html" class="mobile-nav__link">Informations</a></li>
+        <li><a href="/contact.html" class="mobile-nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <nav class="breadcrumb" aria-label="Fil d'Ariane">
+    <div class="container">
+      <ul class="breadcrumb__list">
+        <li class="breadcrumb__item"><a href="/" class="breadcrumb__link">Accueil</a></li>
+        <li class="breadcrumb__item"><span class="breadcrumb__current">Langues</span></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section">
+    <div class="container">
+      <div class="section__header">
+        <h1 class="section__title">Toutes les langues</h1>
+        <p class="section__subtitle">Choisissez la langue que vous souhaitez apprendre et découvrez nos destinations</p>
+      </div>
+      <div class="grid grid--3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&h=200&fit=crop" alt="Apprendre l'anglais" class="card__image" loading="lazy">
+          <div class="card__body">
+            <h2 class="card__title">Anglais</h2>
+            <p class="card__text">La langue internationale par excellence. Maîtrisez l'anglais dans des destinations prestigieuses comme le Royaume-Uni, l'Irlande, Malte, le Canada, l'Australie et bien plus.</p>
+            <div class="card__footer">
+              <a href="/langue.html?langue=anglais" class="btn btn--primary btn--full">Découvrir</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=400&h=200&fit=crop" alt="Apprendre l'allemand" class="card__image" loading="lazy">
+          <div class="card__body">
+            <h2 class="card__title">Allemand</h2>
+            <p class="card__text">Plongez dans la culture germanique au cœur de l'Europe. Découvrez l'Allemagne et l'Autriche avec nos programmes immersifs.</p>
+            <div class="card__footer">
+              <a href="/langue.html?langue=allemand" class="btn btn--primary btn--full">Découvrir</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=400&h=200&fit=crop" alt="Apprendre l'espagnol" class="card__image" loading="lazy">
+          <div class="card__body">
+            <h2 class="card__title">Espagnol</h2>
+            <p class="card__text">Vivez la passion de l'espagnol dans des destinations ensoleillées. Espagne, Mexique, Argentine vous attendent.</p>
+            <div class="card__footer">
+              <a href="/langue.html?langue=espagnol" class="btn btn--primary btn--full">Découvrir</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?w=400&h=200&fit=crop" alt="Apprendre l'italien" class="card__image" loading="lazy">
+          <div class="card__body">
+            <h2 class="card__title">Italien</h2>
+            <p class="card__text">Découvrez la beauté de l'italien dans des villes d'art et d'histoire. Florence, Rome, Milan et bien d'autres.</p>
+            <div class="card__footer">
+              <a href="/langue.html?langue=italien" class="btn btn--primary btn--full">Découvrir</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=400&h=200&fit=crop" alt="Apprendre le chinois" class="card__image" loading="lazy">
+          <div class="card__body">
+            <h2 class="card__title">Chinois</h2>
+            <p class="card__text">Ouvrez-vous à la culture millénaire de la Chine. Apprenez le mandarin dans un environnement authentique.</p>
+            <div class="card__footer">
+              <a href="/langue.html?langue=chinois" class="btn btn--primary btn--full">Découvrir</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=400&h=200&fit=crop" alt="Apprendre le japonais" class="card__image" loading="lazy">
+          <div class="card__body">
+            <h2 class="card__title">Japonais</h2>
+            <p class="card__text">Explorez le Japon et sa langue unique. Immersion culturelle totale dans le pays du soleil levant.</p>
+            <div class="card__footer">
+              <a href="/langue.html?langue=japonais" class="btn btn--primary btn--full">Découvrir</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" role="contentinfo">
+    <div class="footer__container container">
+      <div>
+        <h3 class="footer__section-title">Fri Lingua</h3>
+        <p style="color: rgba(255,255,255,0.8); margin-bottom: 1rem;">Votre partenaire de confiance pour les séjours linguistiques en Suisse romande.</p>
+        <div class="footer__badge">
+          <svg class="footer__badge-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Qualité suisse
+        </div>
+      </div>
+      <div>
+        <h3 class="footer__section-title">Navigation</h3>
+        <ul class="footer__list">
+          <li><a href="/" class="footer__link">Accueil</a></li>
+          <li><a href="/langues.html" class="footer__link">Langues</a></li>
+          <li><a href="/cours.html" class="footer__link">Cours</a></li>
+          <li><a href="/a-propos.html" class="footer__link">A propos</a></li>
+          <li><a href="/promotions.html" class="footer__link">Promotions</a></li>
+          <li><a href="/informations.html" class="footer__link">Informations</a></li>
+          <li><a href="/contact.html" class="footer__link">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer__section-title">Contact</h3>
+        <ul class="footer__list">
+          <li><a href="tel:+41123456789" class="footer__link">+41 12 345 67 89</a></li>
+          <li><a href="mailto:info@frilingua.ch" class="footer__link">info@frilingua.ch</a></li>
+          <li><a href="/contact.html" class="footer__link">Formulaire de contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer__section-title">Informations</h3>
+        <ul class="footer__list">
+          <li><a href="/mentions-legales.html" class="footer__link">Mentions légales</a></li>
+          <li><a href="/confidentialite.html" class="footer__link">Confidentialité</a></li>
+          <li><a href="/cgv.html" class="footer__link">CGV</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2025 Fri Lingua. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <div class="floating-cta">
+    <button class="btn btn--primary" data-open-rdv aria-label="Prendre rendez-vous">Prendre rendez-vous</button>
+  </div>
+
+  <button class="chatbot-toggle" aria-label="Ouvrir le chat">
+    <svg class="chatbot-toggle__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M8 10H8.01M12 10H12.01M16 10H16.01M21 12C21 16.9706 16.9706 21 12 21C10.4605 21 9.02172 20.6333 7.75587 19.9929L3 21L4.00713 16.2441C3.36672 14.9783 3 13.5395 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+  <div class="chatbot-panel">
+    <div class="chatbot-panel__header">
+      <h3 class="chatbot-panel__title">Besoin d'aide ?</h3>
+      <button class="chatbot-panel__close" aria-label="Fermer le chat">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 24px; height: 24px;">
+          <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+    <div class="chatbot-panel__body">
+      <p>Interface de chat (placeholder). Pour toute question, contactez-nous par téléphone ou via le formulaire de contact.</p>
+    </div>
+  </div>
+
+  <div class="modal-overlay" aria-hidden="true">
+    <div class="modal">
+      <div class="modal__header">
+        <h2 class="modal__title" id="modal-title">Prendre rendez-vous</h2>
+        <button class="modal__close" aria-label="Fermer la modal">
+          <svg class="modal__close-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal__body">
+        <iframe class="modal__iframe" src="https://calendly.com/frilingua/rendez-vous" title="Calendrier de rendez-vous" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
+
+
